@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <filter id="soft-shadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="540" fill="#ffffff"/>
+
+  <text x="450" y="36" font-size="20" font-weight="700" text-anchor="middle" fill="#0f172a">Expression Set: Step Chain</text>
+  <text x="450" y="58" font-size="13" text-anchor="middle" fill="#64748b">Steps run in sequence. Each step can assign a value, call a lookup, or branch conditionally.</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="80" y="90" width="740" height="70" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+  <circle cx="120" cy="125" r="22" fill="#1d4ed8"/>
+  <text x="120" y="132" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+  <text x="165" y="115" font-size="14" font-weight="700" fill="#172554">GetBasePrice</text>
+  <text x="165" y="135" font-size="12" fill="#1e40af" font-style="italic">Decision Matrix Action</text>
+  <text x="165" y="152" font-size="12" fill="#1e40af">Inputs: ProductCategory. Output: BasePrice</text>
+
+  <line x1="450" y1="160" x2="450" y2="183" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="80" y="183" width="740" height="70" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+  <circle cx="120" cy="218" r="22" fill="#1d4ed8"/>
+  <text x="120" y="225" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+  <text x="165" y="208" font-size="14" font-weight="700" fill="#172554">GetTierDiscount</text>
+  <text x="165" y="228" font-size="12" fill="#1e40af" font-style="italic">Decision Matrix Action</text>
+  <text x="165" y="245" font-size="12" fill="#1e40af">Inputs: CustomerTier. Output: TierDiscount</text>
+
+  <line x1="450" y1="253" x2="450" y2="276" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Conditional -->
+  <g filter="url(#soft-shadow)">
+    <rect x="80" y="276" width="740" height="70" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  </g>
+  <circle cx="120" cy="311" r="22" fill="#be185d"/>
+  <text x="120" y="318" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+  <text x="165" y="301" font-size="14" font-weight="700" fill="#831843">CheckDiscount</text>
+  <text x="165" y="321" font-size="12" fill="#9d174d" font-style="italic">Conditional Branch</text>
+  <text x="165" y="338" font-size="12" fill="#9d174d">IF TierDiscount > 15 THEN GoTo Step 5 ELSE Continue</text>
+
+  <line x1="450" y1="346" x2="450" y2="369" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="80" y="369" width="740" height="70" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+  <circle cx="120" cy="404" r="22" fill="#1d4ed8"/>
+  <text x="120" y="411" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+  <text x="165" y="394" font-size="14" font-weight="700" fill="#172554">GetVolumeDiscount</text>
+  <text x="165" y="414" font-size="12" fill="#1e40af" font-style="italic">Decision Table Action</text>
+  <text x="165" y="431" font-size="12" fill="#1e40af">Inputs: Quantity. Output: VolumeDiscount</text>
+
+  <line x1="450" y1="439" x2="450" y2="462" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <g filter="url(#soft-shadow)">
+    <rect x="80" y="462" width="740" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  </g>
+  <circle cx="120" cy="497" r="22" fill="#15803d"/>
+  <text x="120" y="504" font-size="18" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+  <text x="165" y="487" font-size="14" font-weight="700" fill="#14532d">ComputeFinal</text>
+  <text x="165" y="507" font-size="12" fill="#166534" font-style="italic">SetValues Assignment</text>
+  <text x="165" y="524" font-size="12" fill="#166534">TotalDiscount = TierDiscount + VolumeDiscount</text>
+
+  <!-- Nesting depth note -->
+  <rect x="80" y="60" width="740" height="25" rx="6" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="450" y="77" font-size="11" text-anchor="middle" fill="#6b7280">Nesting depth limit: 3 levels. Expression Sets calling other Expression Sets count toward this limit.</text>
+</svg>

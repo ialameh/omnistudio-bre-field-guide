@@ -8,6 +8,8 @@ Understanding this changes how you debug it.
 
 BRE is not one thing. It has three distinct layers.
 
+![The three BRE layers](diagrams/mental-model-layers.svg)
+
 ### Layer 1. The definition
 
 This is what you build in the BRE UI. A Decision Matrix, a Decision Table, or an Expression Set. You configure input columns, output columns, rows, conditions, and formulas. None of this runs anything until something calls it.
@@ -43,6 +45,8 @@ BRE is not a full programming language. Expression Sets can handle conditional l
 ## The call chain
 
 The full call chain looks like this:
+
+![The BRE call chain](diagrams/call-chain.svg)
 
 ```
 User clicks something

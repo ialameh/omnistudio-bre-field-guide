@@ -21,6 +21,8 @@ Do not use a Decision Matrix when:
 
 Start with inputs. Define every input column: the name, the data type, and whether it is required.
 
+![Decision Matrix vs Decision Table](diagrams/decision-matrix-vs-table.svg)
+
 Then define outputs. Define every output column: the name, the data type, and the scale for numbers.
 
 Then add rows. Each row is one combination of inputs and their corresponding outputs.

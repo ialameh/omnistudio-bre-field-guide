@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <filter id="soft-shadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="500" fill="#ffffff"/>
+
+  <text x="450" y="36" font-size="20" font-weight="700" text-anchor="middle" fill="#0f172a">The BRE Call Chain</text>
+  <text x="450" y="58" font-size="13" text-anchor="middle" fill="#64748b">Each step in this chain is a potential failure point. Error messages at the top often name the wrong layer.</text>
+
+  <!-- User -->
+  <g filter="url(#soft-shadow)">
+    <rect x="360" y="82" width="180" height="50" rx="25" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  </g>
+  <text x="450" y="112" font-size="14" font-weight="700" text-anchor="middle" fill="#451a03">User clicks</text>
+
+  <line x1="450" y1="132" x2="450" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Omniscript / Flow -->
+  <g filter="url(#soft-shadow)">
+    <rect x="280" y="155" width="340" height="50" rx="10" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+  </g>
+  <text x="450" y="185" font-size="14" font-weight="700" text-anchor="middle" fill="#312e81">Omniscript or Flow</text>
+
+  <line x1="450" y1="205" x2="450" y2="228" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Integration Procedure -->
+  <g filter="url(#soft-shadow)">
+    <rect x="260" y="228" width="380" height="50" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+  <text x="450" y="258" font-size="14" font-weight="700" text-anchor="middle" fill="#172554">Integration Procedure</text>
+
+  <line x1="450" y1="278" x2="450" y2="301" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- BRE Action -->
+  <g filter="url(#soft-shadow)">
+    <rect x="230" y="301" width="440" height="50" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  </g>
+  <text x="450" y="331" font-size="14" font-weight="700" text-anchor="middle" fill="#14532d">BRE Action (Decision Matrix / Table / Expression Set)</text>
+
+  <line x1="450" y1="351" x2="450" y2="374" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- BRE Evaluates -->
+  <g filter="url(#soft-shadow)">
+    <rect x="280" y="374" width="340" height="50" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  </g>
+  <text x="450" y="404" font-size="14" font-weight="700" text-anchor="middle" fill="#831843">BRE evaluates inputs against activated version</text>
+
+  <!-- Return path -->
+  <line x1="450" y1="424" x2="450" y2="447" stroke="#475569" stroke-width="2" stroke-dasharray="6,3" marker-end="url(#arrow)"/>
+
+  <!-- Result returned -->
+  <g filter="url(#soft-shadow)">
+    <rect x="280" y="447" width="340" height="40" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  </g>
+  <text x="450" y="473" font-size="13" font-weight="700" text-anchor="middle" fill="#374151">Result returned up the chain</text>
+
+  <!-- Failure point annotations -->
+  <g opacity="0.85">
+    <rect x="640" y="155" width="230" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="755" y="171" font-size="11" font-weight="600" fill="#92400e">Potential failure points:</text>
+    <text x="755" y="187" font-size="11" fill="#78350f">Bad input values</text>
+
+    <rect x="640" y="228" width="230" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="755" y="251" font-size="11" fill="#78350f">IP input/output mapping errors</text>
+
+    <rect x="640" y="301" width="230" height="40" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="755" y="324" font-size="11" fill="#78350f">Wrong rule name, inactive rule</text>
+
+    <rect x="640" y="374" width="230" height="40" rx="6" fill="#fce7f3" stroke="#be185d" stroke-width="1.5"/>
+    <text x="755" y="397" font-size="11" fill="#9d174d">No matching row, version mismatch</text>
+  </g>
+</svg>

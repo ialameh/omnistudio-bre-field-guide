@@ -9,6 +9,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Added
 
 - 18 chapters covering Quickstart through CI/CD Recipes
+- 4 cookbook examples, 5 templates, 3 case studies
+- 5 SVGs: quickstart-architecture, mental-model-layers, call-chain, decision-matrix-vs-table, expression-set-flow
+- mkdocs site with GitHub Pages deploy workflow
 - 4 cookbook examples (initial rules, Omniscript integration, pricing matrix, deployment)
 - 5 templates (scratch org definition, permission sets, package manifest)
 - 3 case studies (silent no-match, overlapping boundaries, expression nesting depth)

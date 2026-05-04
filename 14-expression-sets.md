@@ -26,6 +26,8 @@ An Expression Set is made of steps. Each step has:
 
 Steps are evaluated in order. The output of one step can be the input of the next.
 
+![Expression Set step chain](diagrams/expression-set-flow.svg)
+
 ## Calling other Expression Sets
 
 An Expression Set can call another Expression Set. This is called nesting. The nesting depth limit is 3 levels.

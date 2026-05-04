@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <filter id="soft-shadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="520" fill="#ffffff"/>
+
+  <text x="450" y="36" font-size="20" font-weight="700" text-anchor="middle" fill="#0f172a">Quickstart: What You Build</text>
+  <text x="450" y="58" font-size="13" text-anchor="middle" fill="#64748b">A discount matrix, a shipping table, and an Integration Procedure that calls both.</text>
+
+  <!-- Left: Matrix -->
+  <g filter="url(#soft-shadow)">
+    <rect x="40" y="90" width="220" height="200" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  </g>
+  <text x="150" y="118" font-size="15" font-weight="700" text-anchor="middle" fill="#14532d">Decision Matrix</text>
+  <text x="150" y="137" font-size="12" text-anchor="middle" fill="#166534">Discount Lookup</text>
+
+  <!-- Matrix table rows -->
+  <rect x="55" y="150" width="190" height="24" rx="4" fill="#bbf7d0"/>
+  <text x="65" y="166" font-size="11" fill="#14532d">Gold / Electronics</text>
+  <text x="230" y="166" font-size="11" text-anchor="end" fill="#14532d">20%</text>
+
+  <rect x="55" y="178" width="190" height="24" rx="4" fill="#ffffff"/>
+  <text x="65" y="194" font-size="11" fill="#14532d">Silver / Electronics</text>
+  <text x="230" y="194" font-size="11" text-anchor="end" fill="#14532d">10%</text>
+
+  <rect x="55" y="206" width="190" height="24" rx="4" fill="#bbf7d0"/>
+  <text x="65" y="222" font-size="11" fill="#14532d">Bronze / *</text>
+  <text x="230" y="222" font-size="11" text-anchor="end" fill="#14532d">0%</text>
+
+  <rect x="55" y="234" width="190" height="24" rx="4" fill="#ffffff"/>
+  <text x="65" y="250" font-size="11" fill="#14532d" font-style="italic">... more rows ...</text>
+
+  <text x="150" y="308" font-size="11" text-anchor="middle" fill="#15803d">Activated</text>
+
+  <!-- Arrow: Matrix to IP -->
+  <line x1="260" y1="190" x2="340" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="300" y="180" font-size="10" text-anchor="middle" fill="#64748b">inputs</text>
+  <text x="300" y="205" font-size="10" text-anchor="middle" fill="#64748b">discount%</text>
+
+  <!-- Center: IP -->
+  <g filter="url(#soft-shadow)">
+    <rect x="340" y="90" width="220" height="200" rx="10" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  </g>
+  <text x="450" y="118" font-size="15" font-weight="700" text-anchor="middle" fill="#172554">Integration Procedure</text>
+  <text x="450" y="137" font-size="12" text-anchor="middle" fill="#1e40af">&lt;ORG&gt;_Pricing_IP</text>
+
+  <!-- IP steps -->
+  <rect x="360" y="155" width="180" height="28" rx="4" fill="#dbeafe"/>
+  <text x="370" y="173" font-size="11" fill="#1e40af">DiscountLookup (Matrix Action)</text>
+
+  <rect x="360" y="189" width="180" height="28" rx="4" fill="#dbeafe"/>
+  <text x="370" y="207" font-size="11" fill="#1e40af">ShippingLookup (Table Action)</text>
+
+  <rect x="360" y="223" width="180" height="28" rx="4" fill="#dbeafe"/>
+  <text x="370" y="241" font-size="11" fill="#1e40af">AssembleResult (SetValues)</text>
+
+  <text x="450" y="308" font-size="11" text-anchor="middle" fill="#1d4ed8">Calls BRE actions</text>
+
+  <!-- Arrow: IP to Table -->
+  <line x1="560" y1="190" x2="640" y2="190" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="600" y="180" font-size="10" text-anchor="middle" fill="#64748b">inputs</text>
+  <text x="600" y="205" font-size="10" text-anchor="middle" fill="#64748b">ship days</text>
+
+  <!-- Right: Table -->
+  <g filter="url(#soft-shadow)">
+    <rect x="640" y="90" width="220" height="200" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  </g>
+  <text x="750" y="118" font-size="15" font-weight="700" text-anchor="middle" fill="#451a03">Decision Table</text>
+  <text x="750" y="137" font-size="12" text-anchor="middle" fill="#92400e">Shipping Lookup</text>
+
+  <!-- Table rows -->
+  <rect x="655" y="150" width="190" height="24" rx="4" fill="#fef3c7"/>
+  <text x="665" y="166" font-size="11" fill="#451a03">0 - 100 mi</text>
+  <text x="830" y="166" font-size="11" text-anchor="end" fill="#451a03">1 day</text>
+
+  <rect x="655" y="178" width="190" height="24" rx="4" fill="#ffffff"/>
+  <text x="665" y="194" font-size="11" fill="#451a03">101 - 500 mi</text>
+  <text x="830" y="194" font-size="11" text-anchor="end" fill="#451a03">3 days</text>
+
+  <rect x="655" y="206" width="190" height="24" rx="4" fill="#fef3c7"/>
+  <text x="665" y="222" font-size="11" fill="#451a03">501 - 1000 mi</text>
+  <text x="830" y="222" font-size="11" text-anchor="end" fill="#451a03">5 days</text>
+
+  <rect x="655" y="234" width="190" height="24" rx="4" fill="#ffffff"/>
+  <text x="665" y="250" font-size="11" fill="#451a03">1001+ mi</text>
+  <text x="830" y="250" font-size="11" text-anchor="end" fill="#451a03">7 days</text>
+
+  <text x="750" y="308" font-size="11" text-anchor="middle" fill="#b45309">Activated</text>
+
+  <!-- Bottom: Outputs -->
+  <g filter="url(#soft-shadow)">
+    <rect x="340" y="340" width="520" height="80" rx="10" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  </g>
+  <text x="450" y="365" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2937">IP Output</text>
+  <text x="450" y="388" font-size="12" text-anchor="middle" fill="#374151">DiscountPercent: 20.00 | ShippingDays: 3</text>
+  <text x="450" y="408" font-size="11" text-anchor="middle" fill="#6b7280" font-style="italic">Returned to Omniscript or Flow caller</text>
+
+  <!-- Arrows down from Matrix, Table, IP to outputs -->
+  <line x1="150" y1="290" x2="450" y2="340" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="750" y1="290" x2="450" y2="340" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="450" y1="290" x2="450" y2="340" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+
+  <!-- Bottom note -->
+  <text x="450" y="490" font-size="11" font-style="italic" text-anchor="middle" fill="#64748b">Each BRE component is activated independently. Drafts do not respond to invocations.</text>
+</svg>
