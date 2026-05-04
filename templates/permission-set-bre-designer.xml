@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+  <description>Grants ability to create, edit, and activate BRE rules</description>
+  <hasActivationRequired>false</hasActivationRequired>
+  <label><ORG> BRE Rule Engine Designer</label>
+  <license>Salesforce</license>
+  <userPermissions>
+    <name>OmniStudioDesigner</name>
+    <enabled>true</enabled>
+  </userPermissions>
+</PermissionSet>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+  <types>
+    <members>OMNI_DecisionMatrix__c</members>
+    <members>OMNI_DecisionTable__c</members>
+    <members>OMNI_ExpressionSet__c</members>
+    <members>OMNI_Rule__c</members>
+    <members>OMNI_RuleSet__c</members>
+    <members>OMNI_Expression__c</members>
+    <name>CustomObject</name>
+  </types>
+  <types>
+    <members><ORG>_Discount_Matrix</members>
+    <members><ORG>_Shipping_Table</members>
+    <members><ORG>_Pricing_IP</members>
+    <name>OmniScript</name>
+  </types>
+  <version>59.0</version>
+</Package>

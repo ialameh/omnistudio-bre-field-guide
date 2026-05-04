@@ -1,0 +1,127 @@
+site_name: OmniStudio BRE Field Guide
+site_description: Practical handbook for the Salesforce OmniStudio Business Rule Engine
+site_url: https://ialameh.github.io/omnistudio-bre-field-guide/
+repo_url: https://github.com/ialameh/omnistudio-bre-field-guide
+repo_name: ialameh/omnistudio-bre-field-guide
+edit_uri: edit/main/
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil
+
+nav:
+  - Home: index.md
+  - Quickstart: 00-quickstart.md
+  - Foundations:
+    - The Mental Model: 01-mental-model.md
+    - Key Concepts: 02-key-concepts.md
+    - Project Structure: 03-project-structure.md
+    - Starting Checklist: 04-starting-checklist.md
+  - Operations:
+    - Troubleshooting: 05-troubleshooting.md
+    - Release and Activation: 06-release-and-activation.md
+    - Anti-Patterns: 07-anti-patterns.md
+    - Glossary: 08-glossary.md
+  - Design and Engineering:
+    - Security: 09-security.md
+    - Testing: 10-testing.md
+    - Observability: 11-observability.md
+    - Decision Matrices: 12-decision-matrices.md
+    - Decision Tables: 13-decision-tables.md
+    - Expression Sets: 14-expression-sets.md
+    - Performance and Limits: 15-performance-and-limits.md
+  - Reference and Migration:
+    - FAQ: 16-faq.md
+    - Migration Guides: 17-migration-guides.md
+    - CI/CD Recipes: 18-cicd-recipes.md
+  - Worked Material:
+    - Cookbook: cookbook/README.md
+    - Templates: templates/README.md
+    - Case Studies: case-studies/README.md
+  - Project:
+    - References: REFERENCES.md
+    - Verification: VERIFICATION.md
+    - Contributing: CONTRIBUTING.md
+    - Code of Conduct: CODE_OF_CONDUCT.md
+    - Changelog: CHANGELOG.md
+
+plugins:
+  - search:
+      lang: en
+  - tags
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ialameh/omnistudio-bre-field-guide
+  generator: false
+
+copyright: >
+  Released under <a href="LICENSE">CC BY 4.0</a>. Salesforce, OmniStudio, Vlocity, Industries, and related marks are trademarks of Salesforce, Inc.

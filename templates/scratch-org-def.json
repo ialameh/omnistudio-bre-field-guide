@@ -1,0 +1,11 @@
+{
+  "orgName": "<ORG> OmniStudio Demo",
+  "edition": "Developer",
+  "features": ["Industries"],
+  "settings": {
+    "industriesSettings": {
+      "enableOmniStudio": true,
+      "enableOmniChannel": true
+    }
+  }
+}
